@@ -1,14 +1,14 @@
 {
-  "display_name": "Python 3.15.2, unittest",
+  "display_name": "Python 3.15.3, unittest",
   "language": [
     "Python",
-    "3.15.2"
+    "3.15.3"
   ],
   "test_framework": [
     "unittest",
     ""
   ],
-  "image_name": "ghcr.io/cyber-dojo-languages/python_unittest:3e6bd97@sha256:19e9425ca2ef401f238c0f5b562da7e4100500e9342b19f3b9be6938d69386f7",
+  "image_name": "ghcr.io/cyber-dojo-languages/python_unittest:8e4c063@sha256:b8d3cb74c3b56b5ce4127e200d4840e7281d86bdc5049835de79c614cc758c30",
   "visible_filenames": [
     "test_hiker.py",
     "hiker.py",
